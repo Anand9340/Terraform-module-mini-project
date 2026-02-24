@@ -1,0 +1,5 @@
+aws_region   = "ap-south-1"
+vpc_cidr     = "10.0.0.0/16"
+ami          = "ami-02ddb77f8f93ca4ca"
+instance_type = "t3.micro"
+bucket_name  = "module-demo-bucket-project-12"
